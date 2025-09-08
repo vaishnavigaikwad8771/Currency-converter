@@ -1,0 +1,57 @@
+
+body {
+    background-color:black;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.converter {
+    background-color: black;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgb(129, 121, 121);
+    width: 400px;
+    height: 200px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+input,select {
+   width: 100%;
+   padding: 10px;
+   border: none;
+   border-radius: 6px;
+   margin-right: 10px;
+   background-color: white;
+}
+.row {
+
+    display: flex;
+    margin-bottom: 1rem;
+
+
+}
+
+select {
+    max-width: 90px;
+    margin-left: 10px;
+}
+
+.swap {
+    text-align: center;
+    margin: 1rem 0;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.swap:hover {
+    color:rgb(0, 123, 255)
+}
